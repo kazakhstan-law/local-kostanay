@@ -24,3 +24,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/176560/kaz/06.12.2022
   rus: https://zan.gov.kz/client/#!/doc/176560/rus/06.12.2022
+repealed_on: 2025-01-06
+repealed_by:
+  code: '205460'
+  key: G24NB00193M
+  requisite: Решение маслихата города Рудного Костанайской области от 31 декабря 2024 года № 193
+  title:
+    rus: Об отмене некоторых решений Рудненского городского маслихата
+    kaz: Рудный қалалық мәслихатының кейбір шешімдерінің күшін жою туралы
+  link: https://zan.gov.kz/client/#!/doc/205460/rus
