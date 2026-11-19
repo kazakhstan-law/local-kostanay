@@ -17,9 +17,24 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2026-11-19
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '232650'
+    key: G26NG00006B
 version_date:
-  kaz: 2019-05-13
-  rus: 2019-05-13
+  kaz: 2026-11-19
+  rus: 2026-11-19
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/131426/kaz/13.05.2019
-  rus: https://zan.gov.kz/client/#!/doc/131426/rus/13.05.2019
+  kaz: https://zan.gov.kz/client/#!/doc/131426/kaz/19.11.2026
+  rus: https://zan.gov.kz/client/#!/doc/131426/rus/19.11.2026
+caused_by:
+  code: '232650'
+  key: G26NG00006B
+  requisite: Решение акима поселка Кушмурун Аулиекольского района Костанайской области от 19 ноября 2026 года № 6
+  title:
+    rus: О внесении изменения в решение акима поселка Кушмурун от 13 мая 2019 года № 2 «Об установлении публичного сервитута»
+    kaz: Құсмұрын кенті әкімінің 2019 жылғы 13 мамырдағы № 2 «Қауымдық сервитут белгілеу туралы» шешіміне өзгерістер енгізу туралы
+  link: https://zan.gov.kz/client/#!/doc/232650/rus
