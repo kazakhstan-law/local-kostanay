@@ -16,9 +16,25 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2026-11-22
+  portal_date: 2026-11-10
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '232334'
+    key: G26NTL0010B
 version_date:
-  kaz: 2019-06-18
-  rus: 2019-06-18
+  kaz: 2026-11-10
+  rus: 2026-11-10
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/132672/kaz/18.06.2019
-  rus: https://zan.gov.kz/client/#!/doc/132672/rus/18.06.2019
+  kaz: https://zan.gov.kz/client/#!/doc/132672/kaz/10.11.2026
+  rus: https://zan.gov.kz/client/#!/doc/132672/rus/10.11.2026
+caused_by:
+  code: '232334'
+  key: G26NTL0010B
+  requisite: Решение акима Пешковского сельского округа Федоровского района Костанайской области от 10 ноября 2026 года № 10
+  title:
+    rus: О внесении изменения в решение акима Пешковского сельского округа от 18 июня 2019 года № 22 «Об установлении публичного сервитута»
+    kaz: Пешков ауылдық округі әкімінің «Қауымдық сервитут белгілеу туралы» 2019 жылғы 18 маусымдағы № 22 шешіміне өзгеріс енгізу туралы
+  link: https://zan.gov.kz/client/#!/doc/232334/rus
