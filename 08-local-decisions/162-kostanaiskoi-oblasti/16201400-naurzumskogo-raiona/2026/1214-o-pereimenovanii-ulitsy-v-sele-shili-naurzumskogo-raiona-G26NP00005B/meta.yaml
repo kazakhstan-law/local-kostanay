@@ -1,0 +1,25 @@
+key: G26NP00005B
+akn: /akn/kz/act/2026-12-14/G26NP00005B
+act_code: '234827'
+requisite: Решение и.о. акима села Шили Наурзумского района Костанайской области от 14 декабря 2026 года № 5
+title:
+  rus: О переименовании улицы в селе Шили Наурзумского района
+  kaz: Науырзым ауданы Шилі ауылындағы көше атын өзгерту туралы
+form: РЕШ
+type_codes:
+- РЕШ
+approved_on: 2026-12-14
+in_force_from: 2027-01-11
+approved_by:
+- '162014009001'
+versions:
+- date: 2026-12-14
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-14
+  rus: 2026-12-14
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/234827/kaz/14.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/234827/rus/14.12.2026

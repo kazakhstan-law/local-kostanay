@@ -1,0 +1,25 @@
+key: G26NOC0007B
+akn: /akn/kz/act/2026-12-14/G26NOC0007B
+act_code: '234874'
+requisite: Решение акима Буденновского сельского округа Мендыкаринского района Костанайской области от 14 декабря 2026 года № 7
+title:
+  rus: О переименовании составных частей села Буденновка
+  kaz: Буденновка ауылының құрамдас бөліктерін қайта атау туралы
+form: РЕШ
+type_codes:
+- РЕШ
+approved_on: 2026-12-14
+in_force_from: 2027-01-10
+approved_by:
+- '162013003002'
+versions:
+- date: 2026-12-14
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-14
+  rus: 2026-12-14
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/234874/kaz/14.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/234874/rus/14.12.2026
