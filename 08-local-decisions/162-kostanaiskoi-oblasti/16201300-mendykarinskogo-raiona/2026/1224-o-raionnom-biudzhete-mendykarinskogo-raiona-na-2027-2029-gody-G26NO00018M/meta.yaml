@@ -1,0 +1,25 @@
+key: G26NO00018M
+akn: /akn/kz/act/2026-12-24/G26NO00018M
+act_code: '235296'
+requisite: Решение Мендыкаринского районного маслихата Костанайской области от 24 декабря 2026 года № 18
+title:
+  rus: О районном бюджете Мендыкаринского района на 2027-2029 годы
+  kaz: Меңдіқара ауданының 2027-2029 жылдарға арналған аудандық бюджеті туралы
+form: РЕШ
+type_codes:
+- РЕШ
+approved_on: 2026-12-24
+in_force_from: 2027-01-01
+approved_by:
+- '162013000002'
+versions:
+- date: 2026-12-24
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-24
+  rus: 2026-12-24
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/235296/kaz/24.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/235296/rus/24.12.2026
